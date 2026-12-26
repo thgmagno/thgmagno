@@ -1,9 +1,18 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Site pessoal
 
-# This is NOT the Next.js you know
+Uma página só, sem servidor e sem JavaScript no navegador. React e Vite geram o HTML pronto na publicação (`vite.config.ts`).
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+- **Projetos, tecnologias e contatos:** `src/conteudo.ts`.
+- **Página e estilo:** `src/pagina.tsx` e `src/estilo.css`.
+- **README.md:** é o perfil no GitHub. Não alimenta o site.
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+## Incluir um projeto
 
-<!-- END:nextjs-agent-rules -->
+1. Capture a tela do app em 390 px de largura, corte em 3:5 e salve em `public/projetos` como WebP de 600 x 1000.
+2. Acrescente o projeto em `src/conteudo.ts`, com as cores dele. Os testes conferem a imagem e o contraste.
+
+## Antes do push
+
+`npm run types && npm run lint && npm run format:check && npm test && npm run build`
+
+O push na `main` publica na Vercel.
