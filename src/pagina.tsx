@@ -22,8 +22,9 @@ export function Pagina() {
         <section className="abertura">
           <h1>Crio sistemas web, do banco à tela.</h1>
           <p>
-            Sou desenvolvedor em Biguaçu, Santa Catarina. Estes são os meus
-            projetos no ar.
+            Sou o Thiago, desenvolvedor web. Cuido de cada projeto do começo ao
+            fim: planejo, desenvolvo, publico e mantenho no ar. Estes são alguns
+            dos que criei.
           </p>
           <a className="botao" href={whatsapp}>
             Conversar no WhatsApp
