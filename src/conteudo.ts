@@ -6,7 +6,7 @@ export interface Projeto {
   acao: string;
   link: string;
   codigo?: string;
-  /** Arquivo em `public/projetos`, 600 x 1000. */
+  /** Arquivo em `public/projetos`, com 600 px de largura. */
   imagem: string;
   /** Cores do próprio projeto. */
   fundo: string;
